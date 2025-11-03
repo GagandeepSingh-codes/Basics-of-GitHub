@@ -1,2 +1,3 @@
 # Basics-of-GitHub
 🚀✨ Help beginners to contribute to open source projects , by understanding the basics of GIt and GitHub....
+Edited by Gagandeep singh
